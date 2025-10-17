@@ -1,9 +1,10 @@
 {
   "name": "jkkn-engineering-standards",
   "owner": {
-    "name": "Boobalan A",
-    "email": "boobalan.a@jkkn.ac.in"
+    "name": "Roja S",
+    "email": "sroja@jkkn.ac.in"
   },
+  "repository": "https://github.com/JKKN-Institutions/Claude-Plugin-Roja",
   "metadata": {
     "description": "Official engineering workflows and standards for JKKN. Institutional knowledge as executable infrastructure.",
     "version": "1.0.0",
@@ -48,6 +49,20 @@
       "author": {
         "name": "Boobalan A"
       }
+    },
+    {
+      "name": "jkkn-debug-plugin",
+      "source": "./plugins/jkkn-debug-plugin",
+      "version": "1.0.0",
+      "description": "Comprehensive debugging plugin for identifying and fixing errors, performance issues, and test failures",
+      "category": "development",
+      "keywords": ["debug", "debugging", "error", "troubleshooting", "testing", "performance"],
+      "author": {
+        "name": "JKKN Engineering",
+        "email": "aiengineering@jkkn.ac.in"
+      },
+      "homepage": "https://github.com/JKKN-Institutions/Claude-Plugin-Roja"
     }
+    
   ]
 }
